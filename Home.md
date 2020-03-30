@@ -1,7 +1,5 @@
 1. 옵셔널 체이닝을 이용하여 볼드부분을 한줄로 표현하시오:
-<pre>
-<code>
-    override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
+<pre><code>override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
         if segue.identifier == Storyboard.ShowImageSegue {
             if let ivc = (segue.destination as? ImageViewController)  {
                 if let sendingButton = sender as? UIButton {
@@ -9,7 +7,5 @@
                 }
             }
         }
-    }
-</pre>
-</code>
+    }</code></pre>
 .
