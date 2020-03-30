@@ -1,4 +1,4 @@
-1. 옵셔널 체이닝을 이용하여 볼드부분을 한줄로 표현하시오.
+1. 옵셔널 체이닝을 이용하여 볼드부분을 한줄로 표현하시오:
 
     override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
         if segue.identifier == Storyboard.ShowImageSegue {
